@@ -1,13 +1,10 @@
 # iwatchme-skills
 
-Agent Skills repository containing reusable skills for document export and Obsidian blog publishing.
-
-This repository follows an Agent Skills-style layout so the same repo can be used by multiple agent clients, including Claude-compatible plugin flows and Codex-style `SKILL.md` discovery.
+Reusable skills for clients that support Agent Skills. Each skill has its own entry point at `skills/<name>/SKILL.md`.
 
 ## Layout
 
 ```text
-.claude-plugin/
 skills/
   iwatchme-markdown-to-styled-docx/
     SKILL.md
@@ -20,7 +17,7 @@ skills/
     SKILL.md
   iwatchme-deep-research/
     SKILL.md
-  gbt14885-asset-classifier/
+  asset-registration/
     SKILL.md
     references/
 ```
@@ -36,10 +33,6 @@ Example:
 ```bash
 npx skills add git@github.com:iwatchme/iwatchme-skills.git
 ```
-
-### Claude-compatible plugin flows
-
-Use the repository root as the plugin root so `.claude-plugin/` and `skills/` are both available.
 
 ### Codex CLI
 
@@ -58,4 +51,4 @@ Example repo/path:
 - `iwatchme-technical-writing`: Technical article writing standards with anti-AI-style quality checks, four-layer review system, and polish mode. Can be used standalone or as a dependency of deep-research.
 - `iwatchme-deep-research`: Three-phase deep research workflow (local scan → explore & dump → offline writing + quality review). Depends on `iwatchme-technical-writing` for writing standards and quality checks.
 
-- `gbt14885-asset-classifier`: Classify asset registers using the national standard and prepare reviewed Shanghai asset-system imports using supplied templates.
+- `asset-registration`: Classify asset registers using the national standard and prepare reviewed Shanghai asset-system imports using supplied templates.
