@@ -20,6 +20,10 @@ skills/
   asset-registration/
     SKILL.md
     references/
+  iwatchme-rss-subscribe/
+    SKILL.md
+    scripts/
+    config.env.example
 ```
 
 ## Install
@@ -52,3 +56,4 @@ Example repo/path:
 - `iwatchme-deep-research`: Three-phase deep research workflow (local scan → explore & dump → offline writing + quality review). Depends on `iwatchme-technical-writing` for writing standards and quality checks.
 
 - `asset-registration`: Classify asset registers using the national standard and prepare reviewed Shanghai asset-system imports using supplied templates.
+- `iwatchme-rss-subscribe`: Find and verify RSS, Atom, YouTube, and RSSHub feeds, then add them to NetNewsWire.
