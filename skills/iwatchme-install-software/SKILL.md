@@ -60,8 +60,10 @@ Use canonical package identifiers, not display names.
    - Verify the binary, App, or `mise ls` entry works.
 6. Commit and push only related files:
    - Run `git -C "$SRC" diff --check`.
-   - Stage only the changed manifest/doc file(s), commit as `feat(software): add <name> via <provider>` (never add an agent co-author), and push `origin main`.
-7. Report scope, provider, changed file(s), verification result, commit, and push result. If any step fails, stop before committing or pushing and show the error.
+   - Stage only the changed manifest/doc file(s). Preserve the user's Git author identity and use `feat(software): add <name> via <provider>` as the subject.
+   - Include exactly one `Co-authored-by` trailer for the agent performing the work in every commit. For Codex, use `Co-authored-by: Codex <267193182+codex@users.noreply.github.com>`. For other agents, use their documented or user-configured name and email. If unknown, ask before committing. Never guess or use another agent's identity.
+   - Supply the trailer as a separate `-m` paragraph unless the client adds it automatically. Before pushing to `origin main`, run `git -C "$SRC" log -1 --format=%B | git interpret-trailers --parse`. If the expected agent attribution is missing, incorrect, or duplicated, stop and report the issue without pushing.
+7. Report scope, provider, changed file(s), verification result, commit, agent co-author, and push result. If any step fails, stop before committing or pushing and show the error.
 
 ## Audit Mode
 
