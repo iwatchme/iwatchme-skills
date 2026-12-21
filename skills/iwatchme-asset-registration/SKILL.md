@@ -1,5 +1,5 @@
 ---
-name: asset-registration
+name: iwatchme-asset-registration
 description: 按 GB/T 14885-2022 给资产清单分类，核对上海资产系统的下拉选项，生成入库 Excel。也可单独审核分类或校验字典。
 ---
 
