@@ -24,6 +24,8 @@ skills/
     SKILL.md
     scripts/
     config.env.example
+  iwatchme-install-software/
+    SKILL.md
 ```
 
 ## Install
@@ -57,3 +59,4 @@ Example repo/path:
 
 - `asset-registration`: Classify asset registers using the national standard and prepare reviewed Shanghai asset-system imports using supplied templates.
 - `iwatchme-rss-subscribe`: Find and verify RSS, Atom, YouTube, and RSSHub feeds, then add them to NetNewsWire.
+- `iwatchme-install-software`: Install, adopt, or audit machine-level macOS software in the `chezmoi` + `Homebrew Bundle` + `mise` dotfiles repo.
